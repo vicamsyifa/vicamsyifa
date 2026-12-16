@@ -6,10 +6,12 @@ I build computer vision systems, from image annotation and model training to a w
 ## Selected work
 
 **[Barcode label inspection with RT-DETRv2](https://github.com/vicamsyifa/barcode-inspection-rtdetrv2)** · undergraduate thesis
+
 Detects damaged barcode labels, reads the codes, and matches inner and outer packaging to return VALID or REJECT.
 Built with PyTorch, FastAPI and React.
 
 **Factory CCTV monitoring** · internship, code not public
+
 Trained YOLOv8 models on factory images and video to monitor plating tanks and dryers in real time over RTSP, with
 results stored in MySQL.
 
